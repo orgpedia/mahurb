@@ -8,46 +8,46 @@
     "record_hash": "a52742845cbc1cc7"
   },
   "state": {
-    "last_revision": 3,
+    "last_revision": 18,
     "edits_file": "202602201611133425.pdf.edits.yml",
     "edits_hash": "",
-    "steps": {
-      "text": {
-        "status": "failed",
-        "reason": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/mukund/orgpedia/mahnew/mahurb/flow/build_doc_/input/pdfs/2026-02/202602201611133425.pdf'",
-        "at": "2026-12-10T06:23:37.259780+00:00"
-      }
-    },
+    "steps": {},
     "steps_seen": {
       "import": "289fd7e34e139775f675c457335ebec518292cff3ec23df969edbb1940d38374 289fd7e34e139775f675c457335ebec518292cff3ec23df969edbb1940d38374 1",
-      "text": "- - 1",
+      "text": "b95e69649976b9b3 485506abcd0b8614 1",
       "text_kind": "805aa10ca83c4054 71f2cf9398c6f055 1",
       "page_ocr": "- - 0",
       "ocr_doubt": "9915f5a2835684a2 c65c732922e80c0c 1",
-      "budget_ocr": "- - 1",
+      "budget_ocr": "ef35cee466782ec0 e985b1a2e4c243ce 1",
       "gcv_page": "- - 0",
-      "words": "- - 1",
-      "text_check": "- - 1",
-      "shapes": "- - 1",
-      "lines": "- - 1",
-      "layout": "- - 1",
-      "tables": "- - 1",
-      "table_check": "- - 1",
-      "split": "- - 1",
-      "roles": "- - 1",
-      "lists": "- - 1",
-      "role_check": "- - 1",
-      "block_check": "- - 1",
-      "values": "- - 1",
-      "issues_report": "6d029b960d4ce886 - 1",
-      "repeats_report": "947ea9397de70324 - 1",
-      "tables_report": "d4ae285faa193416 - 1"
+      "words": "57bc8f83959e8421 ce4a9e2450fe5b4a 1",
+      "text_check": "3fc4ee81bcf34e6d e0e986852f929ce0 1",
+      "shapes": "7abb73ee1690d527 cc21012a761da028 1",
+      "lines": "035192a0328c6b0d 57a0d381fc3bba18 1",
+      "layout": "23be3051bf73bcdc 9d884197c237f472 1",
+      "tables": "042242a4a43d4f48 8a574cdf5f0d5a2c 1",
+      "table_check": "2c0c47e68d1ab575 9e4e7d4f8a02931a 1",
+      "split": "30f6f62040159ffc 47e6983da7106e86 1",
+      "roles": "fd5429a7ce3268e4 a46a359be5aab909 1",
+      "lists": "c9e6bbd27b8b7bb4 20733cd50f072d27 1",
+      "role_check": "f0fd97724b9845ac 0571098540efba2c 1",
+      "block_check": "fc3d11d59d4544e1 27564a4464eaa8d1 1",
+      "values": "a4b490bc8a175f63 77cfc1e0f4e3a697 1",
+      "issues_report": "fcd9fd07b3b2dc01 - 1",
+      "repeats_report": "2f58eb2174a45b9e - 1",
+      "tables_report": "32a7b3e00b338ada - 1"
     }
   },
-  "status": "failed",
+  "status": "done",
   "issues": {
-    "total": 0,
-    "by_code": {}
+    "total": 1,
+    "by_code": {
+      "core:page_number": {
+        "severity": "warning",
+        "count": 1,
+        "step": "role_check"
+      }
+    }
   },
   "versions": {
     "text_kind": {
@@ -59,20 +59,92 @@
       "task": "ocr_agreement",
       "version": "1",
       "config_hash": "bafa54be4d21df5e"
+    },
+    "text": {
+      "task": "pdf_words",
+      "version": "1",
+      "config_hash": "497851928305ad7c"
+    },
+    "budget_ocr": {
+      "task": "budget_tagger",
+      "version": "1",
+      "config_hash": "3feeda465e823c2e"
+    },
+    "words": {
+      "task": "pick",
+      "version": "1",
+      "config_hash": "9b85476aebb911e4"
+    },
+    "text_check": {
+      "task": "deva_check",
+      "version": "2",
+      "config_hash": "9a1b77773d6e120b"
+    },
+    "shapes": {
+      "task": "pdf_shapes",
+      "version": "1",
+      "config_hash": "36998248cd95227f"
+    },
+    "lines": {
+      "task": "ruled_lines",
+      "version": "1",
+      "config_hash": "8e98afcc6ccfb907"
+    },
+    "layout": {
+      "task": "pdftable_finder",
+      "version": "4",
+      "config_hash": "340226968acbc351"
+    },
+    "tables": {
+      "task": "pdftable_cells",
+      "version": "4",
+      "config_hash": "45d4351484c281d2"
+    },
+    "table_check": {
+      "task": "ruled_table_check",
+      "version": "1",
+      "config_hash": "77b024489bab893f"
+    },
+    "split": {
+      "task": "section_splitter",
+      "version": "2",
+      "config_hash": "74c13122b03cd09f"
+    },
+    "roles": {
+      "task": "pattern_tagger",
+      "version": "1",
+      "config_hash": "aaaf58b1281266c1"
+    },
+    "lists": {
+      "task": "list_finder",
+      "version": "2",
+      "config_hash": "ca8c008a37ab79e8"
+    },
+    "role_check": {
+      "task": "pattern_check",
+      "version": "1",
+      "config_hash": "13dc2becc37c4f9c"
+    },
+    "block_check": {
+      "task": "block_check",
+      "version": "1",
+      "config_hash": "d7547d9eb4bde633"
+    },
+    "values": {
+      "task": "value_tagger",
+      "version": "1",
+      "config_hash": "a4cacb04eb078be5"
     }
   },
-  "pages": 0,
+  "pages": 3,
   "image_pages": 0,
   "output": {
     "path": "../../export/build_doc_/202602201611133425.pdf.govdoc.json.zst",
-    "sha256": "0fd87edf6d68bbafdb2b1479bb3a7ae17d3c1790665bf75bf353b9a8dc322487",
-    "sha1": "RXR4INTW432RUM7EHBYY4JBL5E337UTC",
-    "size": 1209,
-    "revision": 3
+    "sha256": "cc526a4d48e22d65e5b54373d3c40da1754ecdcd288a73354a8b61e680685c9c",
+    "sha1": "MYBM6SPBEHFBEBAXVQ2F7L3YHVL4LYU4",
+    "size": 19995,
+    "revision": 18
   },
   "fingerprint_applies": "4f093582ffd9ba6a",
-  "problem": {
-    "step": "text",
-    "reason": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/mukund/orgpedia/mahnew/mahurb/flow/build_doc_/input/pdfs/2026-02/202602201611133425.pdf'"
-  }
+  "fingerprint": "c07871117aded709"
 }
